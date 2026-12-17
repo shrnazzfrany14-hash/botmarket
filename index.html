@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>بات‌مارکت | فروش ربات تلگرام</title>
+<style>
+*{box-sizing:border-box}
+body{
+ margin:0;
+ font-family:Tahoma,Arial;
+ background:#f4f8f5;
+ color:#183b2a;
+}
+header{
+ background:#087d43;
+ color:white;
+ padding:22px;
+ text-align:center;
+}
+header h1{margin:0;font-size:30px}
+nav{
+ background:white;
+ padding:15px;
+ text-align:center;
+ box-shadow:0 2px 8px #ddd;
+}
+nav a{
+ color:#087d43;
+ text-decoration:none;
+ margin:10px;
+ font-size:14px;
+}
+.hero{
+ text-align:center;
+ padding:45px 15px;
+ background:#e1f4e8;
+}
+.hero h2{font-size:25px}
+.hero p{line-height:2}
+button{
+ background:#078747;
+ color:white;
+ border:0;
+ padding:12px 22px;
+ border-radius:9px;
+ font-size:15px;
+}
+.container{padding:20px}
+.container h2{text-align:center}
+.products{
+ display:grid;
+ grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+ gap:15px;
+}
+.card{
+ background:white;
+ border-radius:14px;
+ padding:20px;
+ text-align:center;
+ box-shadow:0 3px 12px #ddd;
+}
+.card .emoji{font-size:40px}
+.card h3{color:#087d43}
+.price{font-weight:bold;color:#078747}
+footer{
+ background:#075c35;
+ color:white;
+ text-align:center;
+ padding:25px;
+ margin-top:35px;
+}
+</style>
+</head>
+<body>
+
+<header>
+<h1>بات‌مارکت 🤖</h1>
+<p>بازار خرید و فروش ربات‌های تلگرام</p>
+</header>
+
+<nav>
+<a href="#">خانه</a>
+<a href="#products">ربات‌ها</a>
+<a href="#about">درباره ما</a>
+<a href="#contact">تماس با ما</a>
+</nav>
+
+<section class="hero">
+<h2>به دنیای ربات‌های تلگرام خوش آمدید!</h2>
+<p>بهترین ربات‌ها را پیدا کن و کسب‌وکار خودت را گسترش بده.</p>
+<button onclick="document.getElementById('products').scrollIntoView()">
+مشاهده ربات‌ها
+</button>
+</section>
+
+<section class="container" id="products">
+<h2>🤖 ربات‌های فروشگاه</h2>
+
+<div class="products">
+
+<div class="card">
+<div class="emoji">🛍️</div>
+<h3>ربات فروشگاهی</h3>
+<p>مدیریت سفارش‌ها و محصولات</p>
+<p class="price">قیمت: به‌زودی</p>
+<button onclick="alert('این محصول به‌زودی ارائه می‌شود')">مشاهده</button>
+</div>
+
+<div class="card">
+<div class="emoji">📚</div>
+<h3>ربات آموزشی</h3>
+<p>مناسب آموزش و آزمون آنلاین</p>
+<p class="price">قیمت: به‌زودی</p>
+<button onclick="alert('این محصول به‌زودی ارائه می‌شود')">مشاهده</button>
+</div>
+
+<div class="card">
+<div class="emoji">💬</div>
+<h3>ربات پشتیبانی</h3>
+<p>پاسخ‌گویی خودکار به کاربران</p>
+<p class="price">قیمت: به‌زودی</p>
+<button onclick="alert('این محصول به‌زودی ارائه می‌شود')">مشاهده</button>
+</div>
+
+</div>
+</section>
+
+<section class="container" id="about">
+<h2>درباره بات‌مارکت</h2>
+<p>بات‌مارکت یک فروشگاه برای معرفی و فروش ربات‌های تلگرام است.</p>
+</section>
+
+<footer id="contact">
+<p>بات‌مارکت | BotMarket</p>
+<p>راه ارتباطی: به‌زودی</p>
+<p>© تمامی حقوق محفوظ است.</p>
+</footer>
+
+</body>
+</html>
